@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "minEngineVersion": "1.26.70",
+  "authors": [
+    "BizCub"
+  ],
+  "githubRepository": "BizCub/more-kills-more-damage-bedrock",
+  "curseforgeProjectId": null,
+  "dependencies": {
+    "@minecraft/server": "2.12.0"
+  },
+  "behavior": {
+    "uuid": "89c8f3b2-8b71-447e-b6e4-80eb394c7df4",
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "a8f610e8-0f73-4cfe-9c9b-e320ec729d8d",
+        "entry": "scripts/main.js"
+      }
+    ]
+  }
+}
